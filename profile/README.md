@@ -3,8 +3,12 @@
 <h1 align="center">Elite Tech</h1>
 
 <p align="center">
-E-mail professionnel, sites web et domaines .cd pour les organisations en RDC.<br>
-Business email, websites and .cd domains for organisations in the DRC.
+<strong>Toute la technologie de votre organisation, chez un seul partenaire.</strong><br>
+All your organisation's technology, with one partner.
+</p>
+
+<p align="center">
+E-mail · Web et domaines · Travail d'équipe · Service client · IA · Automatisation
 </p>
 
 <p align="center">
@@ -13,7 +17,7 @@ Business email, websites and .cd domains for organisations in the DRC.
 <a href="https://www.instagram.com/elitetech_africa/">Instagram</a>
 </p>
 
-## Ce que nous faisons
+## Ce que vous pouvez nous demander dès maintenant
 
 | | |
 |---|---|
@@ -21,9 +25,13 @@ Business email, websites and .cd domains for organisations in the DRC.
 | **[Elite Web](https://elitetech.africa/produits/elite-web)** | Le site web de votre organisation. |
 | **[Elite Domains](https://elitetech.africa/produits/elite-domains)** | Votre nom de domaine, enregistré à votre nom : il vous appartient. |
 
-Notre équipe à Kinshasa vous accompagne. Paiement par mobile money.
+## Ce que nous construisons
 
-## What we do
+Envois groupés, service client assisté par l'IA, travail d'équipe, automatisation et IA au travail : pour qu'une entreprise, une ONG, une école ou une institution trouve tout au même endroit, aujourd'hui et pendant des années.
+
+Notre équipe à Kinshasa met en place, forme vos équipes et reste à vos côtés. Paiement par mobile money.
+
+## What you can ask us for right now
 
 | | |
 |---|---|
@@ -31,7 +39,11 @@ Notre équipe à Kinshasa vous accompagne. Paiement par mobile money.
 | **[Elite Web](https://elitetech.africa/en/produits/elite-web)** | Your organisation's website. |
 | **[Elite Domains](https://elitetech.africa/en/produits/elite-domains)** | Your domain name, registered in your name: it belongs to you. |
 
-Our team in Kinshasa handles set-up. Pay by mobile money.
+## What we are building
+
+Bulk sending, customer service assisted by AI, teamwork, automation and AI at work: so that a business, an NGO, a school or an institution finds everything in one place, today and for years to come.
+
+Our team in Kinshasa sets things up, trains your people and stays with you. Pay by mobile money.
 
 ## Contact
 
